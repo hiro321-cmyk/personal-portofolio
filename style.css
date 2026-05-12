@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+/* for separate section */
+
+html{
+    scroll-behavior: smooth;
+}
+section{
+    height: 100vh;
+}
+body {
+  background-color: #0F172A;
+  color: #F8FAFC;
+  font-family: "Inter", "Poppins", Arial, sans-serif;
+}
+
+#navbar {
+  background-color: #020617; /* very dark, visible on background */
+  padding: 1.25rem;
+  border-bottom: 1px solid #1E293B;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#navbar a {
+  color: #E2E8F0; /* navbar text */
+  font-family: "Inter", "Poppins", Arial, sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+#navbar button{
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+    border: none;
+}
+#navbar a:hover {
+  color: #38BDF8; /* hover text color */
+  background-color: #0F172A;
+}
+
+
+
+body.active{
+    background-color:white;
+    color:black;
+}
+
+body.active #navbar{
+    background-color: white;
+}
+
+body.active #navbar a{
+    color: black;
+}
+
+#about{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+
+}
+.image{
+  width: 50%;
+  padding: 10px;
+}
+.image img{
+  width: 300px;
+  border-radius: 20px;
+}
+.text{
+    max-width: 600px;
+    text-align: justify;
+    font-size: 18px;
+    line-height: 1.8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.text p{
+  text-align: justify;
+
+}
+
+#hobbies{
+  padding: 50px;
+  text-align: center;
+}
+.hobby-container{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap:30px;
+}
+.hobby-card{
+  width: 250px;
+  padding:20px;
+  border-radius: 20px;
+  background-color: red;
+}
+
+.section-title{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
